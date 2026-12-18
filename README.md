@@ -34,6 +34,8 @@ Cybersecurity expert, AI/ML tool builder, and open-source enthusiast. I don't ju
 
 **Next-Generation Privacy-First Android AI Companion**
 
+**CA:** `CmnBn88C7h9XngaT9eaiuETBFFC5LdNip4w7gWZppump`
+
 [![GitHub stars](https://img.shields.io/github/stars/yashab-cyber/NovaDroid?style=for-the-badge&logo=github&color=yellow)](https://github.com/yashab-cyber/NovaDroid)
 [![GitHub forks](https://img.shields.io/github/forks/yashab-cyber/NovaDroid?style=for-the-badge&logo=github&color=blue)](https://github.com/yashab-cyber/NovaDroid)
 [![GitHub last commit](https://img.shields.io/github/last-commit/yashab-cyber/NovaDroid?style=for-the-badge&logo=github&color=orange)](https://github.com/yashab-cyber/NovaDroid)
