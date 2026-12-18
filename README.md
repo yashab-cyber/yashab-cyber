@@ -26,9 +26,27 @@ Cybersecurity expert, AI/ML tool builder, and open-source enthusiast. I don't ju
 
 ---
 
-## 🌟 Featured Project: OpenDroid
+## 🌟 Featured Projects
 
 <div align="center">
+
+### NovaDroid
+
+[![NovaDroid](https://img.shields.io/badge/🤖_NovaDroid-Featured_Project-38BDF8?style=for-the-badge&logo=github)](https://github.com/yashab-cyber/NovaDroid)
+
+**Next-Generation Privacy-First Android AI Companion**
+
+[![GitHub stars](https://img.shields.io/github/stars/yashab-cyber/NovaDroid?style=for-the-badge&logo=github&color=yellow)](https://github.com/yashab-cyber/NovaDroid)
+[![GitHub forks](https://img.shields.io/github/forks/yashab-cyber/NovaDroid?style=for-the-badge&logo=github&color=blue)](https://github.com/yashab-cyber/NovaDroid)
+[![GitHub last commit](https://img.shields.io/github/last-commit/yashab-cyber/NovaDroid?style=for-the-badge&logo=github&color=orange)](https://github.com/yashab-cyber/NovaDroid)
+[![Release](https://img.shields.io/github/v/release/yashab-cyber/NovaDroid?style=for-the-badge&color=38BDF8)](https://github.com/yashab-cyber/NovaDroid/releases/latest)
+[![Website](https://img.shields.io/badge/Website-novadroid--opal.vercel.app-34D399?style=for-the-badge)](https://novadroid-opal.vercel.app)
+
+### [🔗 View NovaDroid Repository →](https://github.com/yashab-cyber/NovaDroid)
+
+<br />
+
+### OpenDroid
 
 [![OpenDroid](https://img.shields.io/badge/🤖_OpenDroid-Featured_Project-00ff00?style=for-the-badge&logo=github)](https://github.com/yashab-cyber/opendroid)
 
@@ -53,7 +71,6 @@ Cybersecurity expert, AI/ML tool builder, and open-source enthusiast. I don't ju
 |:--------|:-----:|:-----:|
 | [🤖 **HackPilot** — AI-Powered Penetration Testing](https://github.com/yashab-cyber/hackpilot) 🔥 `Viral` [![News](https://img.shields.io/badge/📰_Featured_in-News_Journals-ff6b6b?style=flat-square)](https://github.com/yashab-cyber/hackpilot) | [![Stars](https://img.shields.io/github/stars/yashab-cyber/hackpilot?style=flat-square&color=yellow)](https://github.com/yashab-cyber/hackpilot) | [![Forks](https://img.shields.io/github/forks/yashab-cyber/hackpilot?style=flat-square&color=blue)](https://github.com/yashab-cyber/hackpilot) |
 | [😈 **Lucifer** — Advanced Security Framework](https://github.com/yashab-cyber/lucifer) | [![Stars](https://img.shields.io/github/stars/yashab-cyber/lucifer?style=flat-square&color=yellow)](https://github.com/yashab-cyber/lucifer) | [![Forks](https://img.shields.io/github/forks/yashab-cyber/lucifer?style=flat-square&color=blue)](https://github.com/yashab-cyber/lucifer) |
-| [🤖 **NexaDroid** — Privacy-First Android AI Companion](https://github.com/yashab-cyber/NexaDroid) | [![Stars](https://img.shields.io/github/stars/yashab-cyber/NexaDroid?style=flat-square&color=yellow)](https://github.com/yashab-cyber/NexaDroid) | [![Forks](https://img.shields.io/github/forks/yashab-cyber/NexaDroid?style=flat-square&color=blue)](https://github.com/yashab-cyber/NexaDroid) |
 | [🌐 **Hack The Web** — Web Security Toolkit](https://github.com/yashab-cyber/hacktheweb) | [![Stars](https://img.shields.io/github/stars/yashab-cyber/hacktheweb?style=flat-square&color=yellow)](https://github.com/yashab-cyber/hacktheweb) | [![Forks](https://img.shields.io/github/forks/yashab-cyber/hacktheweb?style=flat-square&color=blue)](https://github.com/yashab-cyber/hacktheweb) |
 | [🐧 **KaliGPT** — Kali Linux AI Assistant](https://github.com/yashab-cyber/KaliGpt) | [![Stars](https://img.shields.io/github/stars/yashab-cyber/KaliGpt?style=flat-square&color=yellow)](https://github.com/yashab-cyber/KaliGpt) | [![Forks](https://img.shields.io/github/forks/yashab-cyber/KaliGpt?style=flat-square&color=blue)](https://github.com/yashab-cyber/KaliGpt) |
 | [💥 **Metasploit AI** — AI-Powered Exploit Framework](https://github.com/yashab-cyber/metasploit-ai) | [![Stars](https://img.shields.io/github/stars/yashab-cyber/metasploit-ai?style=flat-square&color=yellow)](https://github.com/yashab-cyber/metasploit-ai) | [![Forks](https://img.shields.io/github/forks/yashab-cyber/metasploit-ai?style=flat-square&color=blue)](https://github.com/yashab-cyber/metasploit-ai) |
