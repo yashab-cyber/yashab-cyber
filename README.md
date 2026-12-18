@@ -26,11 +26,9 @@ Cybersecurity expert, AI/ML tool builder, and open-source enthusiast. I don't ju
 
 ---
 
-## 🌟 Featured Projects
+## 🌟 Featured Project: NovaDroid
 
 <div align="center">
-
-### NovaDroid
 
 [![NovaDroid](https://img.shields.io/badge/🤖_NovaDroid-Featured_Project-38BDF8?style=for-the-badge&logo=github)](https://github.com/yashab-cyber/NovaDroid)
 
@@ -43,21 +41,6 @@ Cybersecurity expert, AI/ML tool builder, and open-source enthusiast. I don't ju
 [![Website](https://img.shields.io/badge/Website-novadroid--opal.vercel.app-34D399?style=for-the-badge)](https://novadroid-opal.vercel.app)
 
 ### [🔗 View NovaDroid Repository →](https://github.com/yashab-cyber/NovaDroid)
-
-<br />
-
-### OpenDroid
-
-[![OpenDroid](https://img.shields.io/badge/🤖_OpenDroid-Featured_Project-00ff00?style=for-the-badge&logo=github)](https://github.com/yashab-cyber/opendroid)
-
-**Open-Source Android Security & Automation Framework**
-
-[![GitHub stars](https://img.shields.io/github/stars/yashab-cyber/opendroid?style=for-the-badge&logo=github&color=yellow)](https://github.com/yashab-cyber/opendroid)
-[![GitHub forks](https://img.shields.io/github/forks/yashab-cyber/opendroid?style=for-the-badge&logo=github&color=blue)](https://github.com/yashab-cyber/opendroid)
-[![GitHub last commit](https://img.shields.io/github/last-commit/yashab-cyber/opendroid?style=for-the-badge&logo=github&color=orange)](https://github.com/yashab-cyber/opendroid)
-[![License](https://img.shields.io/github/license/yashab-cyber/opendroid?style=for-the-badge&color=red)](https://github.com/yashab-cyber/opendroid)
-
-### [🔗 View OpenDroid Repository →](https://github.com/yashab-cyber/opendroid)
 
 </div>
 
