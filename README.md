@@ -26,23 +26,20 @@ Cybersecurity expert, AI/ML tool builder, and open-source enthusiast. I don't ju
 
 ---
 
-## 🌟 Featured Project: NovaDroid
+## 🌟 Featured Project: HackGPT
 
 <div align="center">
 
-[![NovaDroid](https://img.shields.io/badge/🤖_NovaDroid-Featured_Project-38BDF8?style=for-the-badge&logo=github)](https://github.com/yashab-cyber/NovaDroid)
+[![HackGPT](https://img.shields.io/badge/🛡️_HackGPT-Featured_Project-22FF88?style=for-the-badge&logo=github&logoColor=06090c)](https://github.com/yashab-cyber/HackGpt2)
 
-**Next-Generation Privacy-First Android AI Companion**
+**Authorized AI-Powered Security Assessment & Vulnerability Management Platform**
 
-**CA:** `CmnBn88C7h9XngaT9eaiuETBFFC5LdNip4w7gWZppump`
+[![GitHub stars](https://img.shields.io/github/stars/yashab-cyber/HackGpt2?style=for-the-badge&logo=github&color=yellow)](https://github.com/yashab-cyber/HackGpt2)
+[![GitHub forks](https://img.shields.io/github/forks/yashab-cyber/HackGpt2?style=for-the-badge&logo=github&color=blue)](https://github.com/yashab-cyber/HackGpt2)
+[![GitHub last commit](https://img.shields.io/github/last-commit/yashab-cyber/HackGpt2?style=for-the-badge&logo=github&color=orange)](https://github.com/yashab-cyber/HackGpt2)
+[![Release](https://img.shields.io/github/v/release/yashab-cyber/HackGpt2?style=for-the-badge&color=22FF88)](https://github.com/yashab-cyber/HackGpt2/releases/latest)
 
-[![GitHub stars](https://img.shields.io/github/stars/yashab-cyber/NovaDroid?style=for-the-badge&logo=github&color=yellow)](https://github.com/yashab-cyber/NovaDroid)
-[![GitHub forks](https://img.shields.io/github/forks/yashab-cyber/NovaDroid?style=for-the-badge&logo=github&color=blue)](https://github.com/yashab-cyber/NovaDroid)
-[![GitHub last commit](https://img.shields.io/github/last-commit/yashab-cyber/NovaDroid?style=for-the-badge&logo=github&color=orange)](https://github.com/yashab-cyber/NovaDroid)
-[![Release](https://img.shields.io/github/v/release/yashab-cyber/NovaDroid?style=for-the-badge&color=38BDF8)](https://github.com/yashab-cyber/NovaDroid/releases/latest)
-[![Website](https://img.shields.io/badge/Website-novadroid--opal.vercel.app-34D399?style=for-the-badge)](https://novadroid-opal.vercel.app)
-
-### [🔗 View NovaDroid Repository →](https://github.com/yashab-cyber/NovaDroid)
+### [🔗 View HackGPT Repository →](https://github.com/yashab-cyber/HackGpt2)
 
 </div>
 
