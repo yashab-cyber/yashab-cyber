@@ -34,6 +34,8 @@ Cybersecurity expert, AI/ML tool builder, and open-source enthusiast. I don't ju
 
 **Authorized AI-Powered Security Assessment & Vulnerability Management Platform**
 
+**CA:** `DX9mYoFNgkg8s978xW7Wgkdo7Kad5CiNuCVfb7gDpump`
+
 [![GitHub stars](https://img.shields.io/github/stars/yashab-cyber/HackGpt2?style=for-the-badge&logo=github&color=yellow)](https://github.com/yashab-cyber/HackGpt2)
 [![GitHub forks](https://img.shields.io/github/forks/yashab-cyber/HackGpt2?style=for-the-badge&logo=github&color=blue)](https://github.com/yashab-cyber/HackGpt2)
 [![GitHub last commit](https://img.shields.io/github/last-commit/yashab-cyber/HackGpt2?style=for-the-badge&logo=github&color=orange)](https://github.com/yashab-cyber/HackGpt2)
