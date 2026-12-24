@@ -26,22 +26,22 @@ Cybersecurity expert, AI/ML tool builder, and open-source enthusiast. I don't ju
 
 ---
 
-## 🌟 Featured Project: HackGPT
+## 🌟 Featured Project: HackerGPT
 
 <div align="center">
 
-[![HackGPT](https://img.shields.io/badge/🛡️_HackGPT-Featured_Project-22FF88?style=for-the-badge&logo=github&logoColor=06090c)](https://github.com/yashab-cyber/HackGpt2)
+[![HackerGPT](https://img.shields.io/badge/🛡️_HackerGPT-Featured_Project-22FF88?style=for-the-badge&logo=github&logoColor=06090c)](https://github.com/yashab-cyber/HackerGpt)
 
 **Authorized AI-Powered Security Assessment & Vulnerability Management Platform**
 
 **CA:** Soon available
 
-[![GitHub stars](https://img.shields.io/github/stars/yashab-cyber/HackGpt2?style=for-the-badge&logo=github&color=yellow)](https://github.com/yashab-cyber/HackGpt2)
-[![GitHub forks](https://img.shields.io/github/forks/yashab-cyber/HackGpt2?style=for-the-badge&logo=github&color=blue)](https://github.com/yashab-cyber/HackGpt2)
-[![GitHub last commit](https://img.shields.io/github/last-commit/yashab-cyber/HackGpt2?style=for-the-badge&logo=github&color=orange)](https://github.com/yashab-cyber/HackGpt2)
-[![Release](https://img.shields.io/github/v/release/yashab-cyber/HackGpt2?style=for-the-badge&color=22FF88)](https://github.com/yashab-cyber/HackGpt2/releases/latest)
+[![GitHub stars](https://img.shields.io/github/stars/yashab-cyber/HackerGpt?style=for-the-badge&logo=github&color=yellow)](https://github.com/yashab-cyber/HackerGpt)
+[![GitHub forks](https://img.shields.io/github/forks/yashab-cyber/HackerGpt?style=for-the-badge&logo=github&color=blue)](https://github.com/yashab-cyber/HackerGpt)
+[![GitHub last commit](https://img.shields.io/github/last-commit/yashab-cyber/HackerGpt?style=for-the-badge&logo=github&color=orange)](https://github.com/yashab-cyber/HackerGpt)
+[![Release](https://img.shields.io/github/v/release/yashab-cyber/HackerGpt?style=for-the-badge&color=22FF88)](https://github.com/yashab-cyber/HackerGpt/releases/latest)
 
-### [🔗 View HackGPT Repository →](https://github.com/yashab-cyber/HackGpt2)
+### [🔗 View HackerGPT Repository →](https://github.com/yashab-cyber/HackerGpt)
 
 </div>
 
